@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surf School</title>
+  <!-- Bootstrap CSS -->
+  <link href="Bootstrap/Bootstrap/css/bootstrap.css" rel="stylesheet">
+  <style>
+
+    
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e'); 
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+    }
+    .hero h1 {
+      color: white;
+      background: rgba(0,0,0,0.5);
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ NAVBAR 1er -->
+   
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">SurfSchool</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Le programme</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Nos prochaines sessions</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--  SECTION Hero -->
+
+  <header class="hero d-flex align-items-center justify-content-center text-center">
+    <h1 class="display-4">Bienvenue à la Surf School</h1>
+  </header>
+
+  <!-- ICÔNES 3 -->
+  
+<section class="py-5 text-center container">
+  <div class="row">
+
+    <!-- Bloc 1 -->
+    <div class="col-md-4">
+      <i class="fas fa-euro-sign fa-3x mb-3"></i>
+      <h5>Pas chère</h5>
+      <p>Des tarifs accessibles pour tous les niveaux.</p>
+    </div>
+
+    <!-- Bloc 2 -->
+
+    <div class="col-md-4">
+      <i class="fas fa-spa fa-3x mb-3"></i>
+      <h5>Relax</h5>
+      <p>Un cadre apaisant pour apprendre à son rythme.</p>
+    </div>
+
+    <!-- Bloc 3 -->
+     
+    <div class="col-md-4">
+      <i class="fas fa-users fa-3x mb-3"></i>
+      <h5>La communauté</h5>
+      <p>Rejoins une famille de passionnés de surf.</p>
+    </div>
+  </div>
+</section>
+
+
+ <!-- TÉMOIGNAGES -->
+<section class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Témoignages</h2>
+    <div class="row">
+      <!-- Témoignage 1 -->
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 text-center">
+          <img src="images/Photo1.jpeg" alt="Ibrahim Cissé">
+          <div class="card-body">
+            <p class="card-text">"Une expérience incroyable ! J’ai adoré chaque moment."</p>
+          </div>
+          <div class="card-footer">
+            <h6 class="mb-0">– Ibrahim Cissé</h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 text-center">
+          <img src="images/Photo2.jpeg" class="card-img-top" alt="Mohamed Diallo">
+          <div class="card-body">
+            <p class="card-text">"Des moniteurs très pros et une ambiance au top."</p>
+          </div>
+          <div class="card-footer">
+            <h6 class="mb-0">– Mohamed Diallo</h6>
+          </div>
+        </div>
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 text-center">
+          <img src="images/Photo3.jpeg" class="card-img-top" alt="Demba Soumaré">
+          <div class="card-body">
+            <p class="card-text">"J’ai progressé super vite, je recommande à 100%."</p>
+          </div>
+          <div class="card-footer">
+            <h6 class="mb-0">– Demba Soumaré</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PRIX -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Nos Tarifs</h2>
+      <div class="row">
+       <div class="col-md-4 mb-3">
+  <div class="card text-center">
+    <div class="card-header">Débutant</div>
+    <div class="card-body">
+      <h5 class="card-title">150€ / semaine</h5>
+      <p class="card-text">Cours quotidiens et prêt du matériel.</p>
+      <a href="#" class="btn btn-outline-primary">S'inscrire</a>
+    </div>
+  </div>
+</div>
+
+        <div class="col-md-4 mb-3">
+          <div class="card text-center">
+            <div class="card-header">Intermédiaire</div>
+            <div class="card-body">
+              <h5 class="card-title">200€ / semaine</h5>
+              <p class="card-text">Coaching personnalisé et analyse vidéo.</p>
+              <a href="#" class="btn btn-primary">S'inscrire</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card text-center">
+            <div class="card-header">Avancé</div>
+            <div class="card-body">
+              <h5 class="card-title">300€ / semaine</h5>
+              <p class="card-text">Sessions libres encadrées et excursions.</p>
+              <a href="#" class="btn btn-primary">S'inscrire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light text-center py-4">
+    <p class="mb-0">&copy; 2025 Surf School - Tous droits réservés</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="Bootstrap/Bootstrap/js/bootstrap.js"></script>
+</body>
+</html>
